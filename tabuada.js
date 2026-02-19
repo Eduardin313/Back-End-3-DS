@@ -1,0 +1,11 @@
+let mult = 9
+console.log(mult *1)
+console.log(mult *2) 
+console.log(mult *3) 
+console.log(mult *4) 
+console.log(mult *5)
+console.log(mult *6)
+console.log(mult *7)  
+console.log(mult *8) 
+console.log(mult *9)
+console.log(mult *10)  
